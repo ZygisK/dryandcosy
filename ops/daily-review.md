@@ -84,3 +84,7 @@ Goal ladder: 1k impressions/month -> 10k/month -> steady outbound clicks -> Amaz
 New pages: /black-friday-warm-home/, /cosy-christmas-gifts/, /gifts-for-a-first-home/ (top-pick box on each).
 12 pins bf-*/xg-* (v4edit + new `badge` pill: Black Friday / Gift guide). No fake discounts: copy says "check today's price".
 Schedule: 24 Nov x4, 25 x3, 26 x2, 27 x2, 30 Nov Cyber Monday. Judge by outbound clicks + Amazon clicks in first week of Dec.
+
+## 29 Nov: gap fix + batch 7
+Weekend 28-29 Nov had no pins (seasonal batch ended Fri). Rule: always keep >= 3 days of pins scheduled; last trigger of each batch must build/schedule the next.
+Batch 7 cx-*: 14 December pins (badge + guide links), 29 Nov - 2 Dec.
