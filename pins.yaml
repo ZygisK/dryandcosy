@@ -2599,7 +2599,7 @@
   title: Spa Night at Home Gift Ideas for Christmas
   description: 'Spa night at home gift ideas for her and for mum: a bath tray, soft ivory towels, an amber candle and a hot water bottle. Cosy self care Christmas gifts 2026 she will actually use. Pamper gift ideas, cosy gifts and stocking fillers. Save this.'
   alt: A spa night at home, wrapped up. Soft towels, a bath tray, a candle. Done.
-  status: approved
+  status: held
 - slug: cx-hygge-christmas
   style: v4edit
   badge: Christmas 2026
@@ -2629,7 +2629,7 @@
   title: 'The Cheapest Way to Keep Heat In This December: Window Insulation Ideas'
   description: 'Cheap window insulation ideas to keep heat in this winter: thermal curtains, window film and draught seals for UK and Irish homes. How to keep a cold house warm for less and cut your heating bill in December. Save this.'
   alt: The cheapest way to keep heat in. Thermal curtains, closed at dusk.
-  status: approved
+  status: held
 - slug: cx-xmas-washing
   style: v4edit
   badge: Christmas week
@@ -2644,7 +2644,7 @@
   title: Where to Dry Washing Indoors When the House Is Full at Christmas
   description: 'Where to dry washing indoors in winter: the best and worst spots in the house to stop damp, condensation and musty smells, even with a full house at Christmas. Drying clothes indoors without a tumble dryer, UK tips. Save this.'
   alt: Where to dry washing with a full house. The best and worst spots, and why.
-  status: approved
+  status: held
 - slug: cx-laundry-gift
   style: v4edit
   badge: Gift guide
@@ -2659,7 +2659,7 @@
   title: Practical Christmas Gifts for Someone Who Hates Wash Day
   description: 'Practical Christmas gift ideas for someone who hates wash day: a heated airer with a cover, a dehumidifier for drying washing and small laundry room upgrades. Useful gifts for new homeowners and renters 2026. Save this.'
   alt: Gifts for someone who hates wash day. A heated airer, a dehumidifier, a calm corner.
-  status: approved
+  status: held
 - slug: cx-cleaning
   style: v4edit
   badge: Before Christmas
@@ -2674,7 +2674,7 @@
   title: Natural Cleaning Recipes to Freshen the House Before Christmas
   description: 'Natural cleaning recipes for a fresh, calm home before Christmas: simple vinegar, bicarbonate of soda and lemon cleaners for windows, mould spots and musty rooms. Christmas cleaning checklist and cleaning hacks. Save this.'
   alt: Natural cleaning recipes for a fresh house. Vinegar, bicarb and lemon. No harsh smells.
-  status: approved
+  status: held
 - slug: cx-cold-in-bed
   style: v4edit
   badge: Gift guide
@@ -2719,7 +2719,7 @@
   title: Musty Smell in the Wardrobe? Fix It Before Christmas
   description: 'How to get rid of a musty smell in your wardrobe and stop clothes smelling damp: moisture traps, airflow, lavender and a small dehumidifier. Wardrobe damp and mould prevention for UK homes. Save this.'
   alt: Musty wardrobe? Fix it in a weekend. Why clothes smell damp, and what stops it.
-  status: approved
+  status: held
 - slug: cx-hot-water-bottle
   style: v4edit
   badge: Stocking filler
@@ -2734,7 +2734,7 @@
   title: The Hot Water Bottle Everyone Needs This Winter (A Cosy Stocking Filler)
   description: 'Hot water bottle guide: how to choose a good hot water bottle and use it safely, plus the best soft covers. A cheap, cosy stocking filler and a way to stay warm for less this winter. Christmas gift ideas under budget. Save this.'
   alt: The hot water bottle everyone needs this winter. How to choose one, and use it safely.
-  status: approved
+  status: held
 - slug: cx-wfh-warm
   style: v4edit
   badge: Working from home
@@ -2749,7 +2749,7 @@
   title: How to Stay Warm Working From Home Without the Heating On
   description: 'How to stay warm working from home in winter without heating the whole house: a heated throw, a foot warmer, a heated gilet and draught fixes. Cut your energy bill this December. Work from home tips UK. Save this.'
   alt: Stay warm at your desk without the heating on. A heated throw, a foot warmer, a gilet.
-  status: approved
+  status: held
 - slug: cx-christmas-eve
   style: v4edit
   badge: Christmas 2026
@@ -2764,4 +2764,200 @@
   title: Cosy Living Room Ideas for a Slow Christmas Eve
   description: 'Cosy living room ideas for winter and Christmas Eve: warm lamp light, a chunky throw, soft cushions and a calm, uncluttered room. Hygge living room decor ideas on a budget. Cosy Christmas at home inspiration. Save this.'
   alt: Christmas Eve, cosy and slow. A warm living room, a throw, the kettle on.
+  status: held
+- slug: f-december-mornings
+  style: v4edit
+  pos: left
+  img: https://d8j0ntlcm91z4.cloudfront.net/user_3FDbNzlEbXxPd9YTEesHn3buNHV/hf_20261115_132519_3cf4fab3-2aaf-4a79-a835-52eff6e6e33a.png
+  kicker: Slow mornings
+  head: December mornings
+  tail: like this
+  sub: Linen, low light, nowhere to be.
+  url: /look-early-nights/
+  board: Cosy Winter Home
+  title: December mornings like this
+  description: 'Slow December mornings in a calm, warm bedroom: soft linen bedding, a chunky knit throw, a linen lamp and a cup of tea. Cosy bedroom aesthetic, slow living and winter home inspiration. Every piece in the photo is linked. Save this.'
+  alt: December mornings like this. Linen, low light, nowhere to be.
+  status: approved
+- slug: f-cold-night
+  style: v4edit
+  pos: left
+  img: https://d8j0ntlcm91z4.cloudfront.net/user_3FDbNzlEbXxPd9YTEesHn3buNHV/hf_20261115_132455_7c78bb9f-8490-4d4c-ba7c-a75ee1d10676.png
+  kicker: Small rituals
+  head: The best part
+  tail: of a cold night
+  sub: Heavy blankets, a warm bed, rain on the window.
+  url: /look-warm-bed/
+  board: Cosy Winter Home
+  title: The best part of a cold night
+  description: 'The best part of a cold night: a warm bed with layered wool blankets, linen sheets and a hot water bottle. Cosy winter bedroom aesthetic and hygge bedroom ideas. Every piece in the photo is linked. Save this.'
+  alt: The best part of a cold night. Heavy blankets, a warm bed, rain on the window.
+  status: approved
+- slug: f-sunday-reset
+  style: v4edit
+  pos: left
+  img: https://d8j0ntlcm91z4.cloudfront.net/user_3FDbNzlEbXxPd9YTEesHn3buNHV/hf_20261027_220656_82e8224f-c57e-4538-a8c4-014c7f0a575a.png
+  kicker: Small rituals
+  head: My Sunday
+  tail: reset
+  sub: A long bath, a candle, the phone in the other room.
+  url: /look-sunday-bath/
+  board: Cosy Winter Home
+  title: My Sunday reset
+  description: 'My Sunday reset: a long bath, a candle, soft towels and a bath tray. Calm bathroom aesthetic, self care Sunday and slow living ideas for winter. Every piece in the photo is linked. Save this.'
+  alt: My Sunday reset. A long bath, a candle, the phone in the other room.
+  status: approved
+- slug: f-lamps-on
+  style: v4edit
+  pos: left
+  img: https://d8j0ntlcm91z4.cloudfront.net/user_3FDbNzlEbXxPd9YTEesHn3buNHV/hf_20261027_220540_e5c921c2-ca97-420f-9429-750d154f0589.png
+  kicker: Winter evenings
+  head: 4pm,
+  tail: lamps on
+  sub: The dark comes early. I like it this way.
+  url: /look-winter-evenings/
+  board: Cosy Winter Home
+  title: 4pm, lamps on
+  description: '4pm and the lamps go on: a warm living room on a dark winter evening, soft throws, low light and a calm, uncluttered space. Cosy living room aesthetic and hygge home inspiration. Every piece in the photo is linked. Save this.'
+  alt: 4pm, lamps on. The dark comes early. I like it this way.
+  status: approved
+- slug: f-kettle-on
+  style: v4edit
+  pos: left
+  img: https://d8j0ntlcm91z4.cloudfront.net/user_3FDbNzlEbXxPd9YTEesHn3buNHV/hf_20261115_132455_52442ef3-2bfc-4d03-b49a-ddcb418d387f.png
+  kicker: Slow mornings
+  head: First thing,
+  tail: kettle on
+  sub: Before the phone, before the news.
+  url: /look-kettle-on/
+  board: Cosy Winter Home
+  title: First thing, kettle on
+  description: 'First thing, kettle on: a calm kitchen corner on a winter morning with a cream teapot, stoneware mugs and linen tea towels. Slow living, cosy kitchen aesthetic and morning routine inspiration. Every piece in the photo is linked. Save this.'
+  alt: First thing, kettle on. Before the phone, before the news.
+  status: approved
+- slug: f-all-december
+  style: v4edit
+  pos: left
+  img: https://d8j0ntlcm91z4.cloudfront.net/user_3FDbNzlEbXxPd9YTEesHn3buNHV/hf_20261115_132455_e8571d21-2ada-48d8-8ed8-cd652c38a5dc.png
+  kicker: Small rituals
+  head: Where I will be
+  tail: all December
+  sub: A chair by the window and a long book.
+  url: /look-reading-corner/
+  board: Cosy Winter Home
+  title: Where I will be all December
+  description: 'Where I will be all December: a reading corner by the window with a soft armchair, a wool throw, a lamp and a stack of books. Cosy reading nook ideas and hygge home aesthetic. Every piece in the photo is linked. Save this.'
+  alt: Where I will be all December. A chair by the window and a long book.
+  status: approved
+- slug: f-let-it-rain
+  style: v4edit
+  pos: left
+  img: https://d8j0ntlcm91z4.cloudfront.net/user_3FDbNzlEbXxPd9YTEesHn3buNHV/hf_20261027_220608_cc943900-137e-498c-b36e-5cdaa2af2531.png
+  kicker: Rainy days
+  head: Let it rain,
+  tail: we are not going anywhere
+  sub: A window seat, a pot of tea, a long afternoon.
+  url: /look-rainy-days/
+  board: Cosy Winter Home
+  title: Let it rain, we are not going anywhere
+  description: 'Let it rain: a cosy window seat with linen cushions, a knit blanket and a pot of tea on a grey winter afternoon. Rainy day aesthetic, slow living and cosy home inspiration. Every piece in the photo is linked. Save this.'
+  alt: Let it rain, we are not going anywhere. A window seat, a pot of tea, a long afternoon.
+  status: approved
+- slug: f-hotel-at-home
+  style: v4edit
+  pos: left
+  img: https://d8j0ntlcm91z4.cloudfront.net/user_3FDbNzlEbXxPd9YTEesHn3buNHV/hf_20261027_220802_4f3ade93-2a3d-4786-a8e2-7b6880b4e962.png
+  kicker: Small luxuries
+  head: The little things
+  tail: that make it feel like a hotel
+  sub: Fresh towels, folded and stacked.
+  url: /look-hotel-towels/
+  board: Cosy Winter Home
+  title: The little things that make it feel like a hotel
+  description: 'The little things that make home feel like a hotel: fresh ivory towels folded in thirds, a woven basket and a candle. Calm bathroom aesthetic and hotel style home ideas. Every piece in the photo is linked. Save this.'
+  alt: The little things that make it feel like a hotel. Fresh towels, folded and stacked.
+  status: approved
+- slug: word-lagom
+  style: word
+  photo: photo-1772797583328-f83bc3f94f80
+  head: Lagom
+  meta: (adj.) Swedish, LAH-gom
+  definition: Not too much, not too little. Just right.
+  url: /hygge-winter-home-ideas/
+  board: Cosy Winter Home
+  title: 'Lagom meaning: the Swedish word for just the right amount'
+  description: 'Lagom is the Swedish word for just the right amount: not too much, not too little. A calm, balanced home with only what you need. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.'
+  alt: Lagom meaning. Not too much, not too little. Just right.
+  status: approved
+- slug: word-wabi-sabi
+  style: word
+  photo: photo-1747930211843-6af9574d7615
+  head: Wabi-sabi
+  meta: (n.) Japanese, WAH-bee SAH-bee
+  definition: Finding beauty in things that are imperfect, simple and quietly worn.
+  url: /hygge-meaning/
+  board: Cosy Winter Home
+  title: 'Wabi-sabi meaning: the Japanese art of finding beauty in imperfection'
+  description: 'Wabi-sabi is the Japanese idea of finding beauty in imperfection: handmade ceramics, worn wood, linen that creases. A slow, calm way to live and decorate. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.'
+  alt: Wabi-sabi meaning. Finding beauty in things that are imperfect, simple and quietly worn.
+  status: approved
+- slug: word-sobremesa
+  style: word
+  photo: photo-1731481382640-4859340396a7
+  head: Sobremesa
+  meta: (n.) Spanish, soh-breh-MEH-sah
+  definition: The time spent lingering at the table after a meal, talking long after the food is gone.
+  url: /cosy-living-room-ideas/
+  board: Cosy Winter Home
+  title: 'Sobremesa meaning: the Spanish word for lingering at the table'
+  description: Sobremesa is the Spanish word for lingering at the table after a meal, talking long after the plates are empty. Candles, good company and long winter evenings. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.
+  alt: Sobremesa meaning. The time spent lingering at the table after a meal, talking long after the food is gone.
+  status: approved
+- slug: word-tsundoku
+  style: word
+  photo: photo-1543002588-bfa74002ed7e
+  head: Tsundoku
+  meta: (n.) Japanese, tsoon-DOH-koo
+  definition: Buying books and letting them pile up, unread, waiting for the right evening.
+  url: /hygge-winter-home-ideas/
+  board: Cosy Winter Home
+  title: 'Tsundoku meaning: the Japanese word for a pile of unread books'
+  description: 'Tsundoku is the Japanese word for buying books and letting them pile up unread. Winter is when the pile finally gets read: a lamp, a throw and a quiet corner. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.'
+  alt: Tsundoku meaning. Buying books and letting them pile up, unread, waiting for the right evening.
+  status: approved
+- slug: word-snuggery
+  style: word
+  photo: photo-1634148737510-727f137375e0
+  head: Snuggery
+  meta: (n.) English, SNUG-uh-ree
+  definition: A small, warm, comfortable room where you can hide away from the world.
+  url: /cosy-living-room-ideas/
+  board: Cosy Winter Home
+  title: 'Snuggery meaning: the old English word for a small, cosy room'
+  description: Snuggery is an old English word for a small, warm, comfortable room to hide away in. A soft chair, a blanket and a door you can close on a cold night. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.
+  alt: Snuggery meaning. A small, warm, comfortable room where you can hide away from the world.
+  status: approved
+- slug: word-friluftsliv
+  style: word
+  photo: photo-1611882830320-3932515c0293
+  head: Friluftsliv
+  meta: (n.) Norwegian, FREE-loofts-leev
+  definition: Open-air living. Going out into the cold, whatever the weather, and coming home glowing.
+  url: /hygge-meaning/
+  board: Cosy Winter Home
+  title: 'Friluftsliv meaning: the Norwegian art of open-air living'
+  description: 'Friluftsliv is the Norwegian idea of open-air living: walking out into the cold whatever the weather, then coming home to warmth. The perfect partner to a cosy home. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.'
+  alt: Friluftsliv meaning. Open-air living. Going out into the cold, whatever the weather, and coming home glowing.
+  status: approved
+- slug: word-vorfreude
+  style: word
+  photo: photo-1639840320976-018bb62baec2
+  head: Vorfreude
+  meta: (n.) German, FOR-froy-duh
+  definition: The joy of looking forward to something, sometimes even sweeter than the thing itself.
+  url: /hygge-winter-home-ideas/
+  board: Cosy Winter Home
+  title: 'Vorfreude meaning: the German word for the joy of looking forward'
+  description: 'Vorfreude is the German word for the joy of looking forward to something. December is made of it: lights in the window and the days counting down. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.'
+  alt: Vorfreude meaning. The joy of looking forward to something, sometimes even sweeter than the thing itself.
   status: approved
