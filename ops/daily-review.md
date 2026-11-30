@@ -88,3 +88,8 @@ Schedule: 24 Nov x4, 25 x3, 26 x2, 27 x2, 30 Nov Cyber Monday. Judge by outbound
 ## 29 Nov: gap fix + batch 7
 Weekend 28-29 Nov had no pins (seasonal batch ended Fri). Rule: always keep >= 3 days of pins scheduled; last trigger of each batch must build/schedule the next.
 Batch 7 cx-*: 14 December pins (badge + guide links), 29 Nov - 2 Dec.
+
+## 30 Nov: why the new pins don't pop
+30d per-pin: Coming home to this 2,707 (no link, emotional title) | Komorebi word 613 | Hygge meaning 371 (linked, 2 outbound) | Hiraeth 318 | vs gift/BF/shop-the-look pins 14-25 each.
+Same photo (ed-coming-home) as "Coming home to this" = 2,707 vs as "Practical Christmas Gifts for a First Home" = 22. Framing, not photo, is the difference.
+Rule from batch 8: emotional/first-person titles, no badges, no selling words on image or title; link quietly to /look-*/ pages; plus word pins linked to hygge pages.
