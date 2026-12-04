@@ -93,3 +93,5 @@ Batch 7 cx-*: 14 December pins (badge + guide links), 29 Nov - 2 Dec.
 30d per-pin: Coming home to this 2,707 (no link, emotional title) | Komorebi word 613 | Hygge meaning 371 (linked, 2 outbound) | Hiraeth 318 | vs gift/BF/shop-the-look pins 14-25 each.
 Same photo (ed-coming-home) as "Coming home to this" = 2,707 vs as "Practical Christmas Gifts for a First Home" = 22. Framing, not photo, is the difference.
 Rule from batch 8: emotional/first-person titles, no badges, no selling words on image or title; link quietly to /look-*/ pages; plus word pins linked to hygge pages.
+
+## 4 Dec: batch 9 scheduled (10 word + 5 feeling), 4-7 Dec. Read again ~14 Dec when batch 8 is 2 weeks old.
