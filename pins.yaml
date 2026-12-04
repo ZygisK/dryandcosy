@@ -2961,3 +2961,193 @@
   description: 'Vorfreude is the German word for the joy of looking forward to something. December is made of it: lights in the window and the days counting down. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.'
   alt: Vorfreude meaning. The joy of looking forward to something, sometimes even sweeter than the thing itself.
   status: posted
+- slug: f-door-closes
+  style: v4edit
+  pos: left
+  img: https://d8j0ntlcm91z4.cloudfront.net/user_3FDbNzlEbXxPd9YTEesHn3buNHV/hf_20261027_220608_60ba4e63-033b-4e06-bc6a-919f2ea08091.png
+  kicker: Small rituals
+  head: The door closes,
+  tail: the day is done
+  sub: Coat off, lamp on, kettle on.
+  url: /look-coming-home/
+  board: Cosy Winter Home
+  title: The door closes, the day is done
+  description: 'The door closes and the day is done: a warm, calm entryway with a coat on the peg, a wool throw and soft lamp light. Cosy home aesthetic and slow living inspiration for winter evenings. Every piece in the photo is linked. Save this.'
+  alt: The door closes, the day is done. Coat off, lamp on, kettle on.
+  status: approved
+- slug: f-in-its-place
+  style: v4edit
+  pos: left
+  img: https://d8j0ntlcm91z4.cloudfront.net/user_3FDbNzlEbXxPd9YTEesHn3buNHV/hf_20261027_220717_a698b6c8-e9a4-4b54-9283-5d9c05796060.png
+  kicker: Slow living
+  head: Everything in its place,
+  tail: nothing extra
+  sub: Oak, glass and stoneware. Quiet shelves.
+  url: /look-open-shelves/
+  board: Cosy Winter Home
+  title: Everything in its place, nothing extra
+  description: 'Everything in its place, nothing extra: calm open kitchen shelves with oak, glass jars and stoneware. Minimal cosy kitchen aesthetic and open shelf styling ideas. Every piece in the photo is linked. Save this.'
+  alt: Everything in its place, nothing extra. Oak, glass and stoneware. Quiet shelves.
+  status: approved
+- slug: f-lights-low
+  style: v4edit
+  pos: left
+  img: https://d8j0ntlcm91z4.cloudfront.net/user_3FDbNzlEbXxPd9YTEesHn3buNHV/hf_20261027_220540_f3c9de97-54e6-4c54-b138-52ec62409da5.png
+  kicker: Small rituals
+  head: Lights low,
+  tail: phone away
+  sub: The ten quiet minutes before sleep.
+  url: /look-before-bed/
+  board: Cosy Winter Home
+  title: Lights low, phone away
+  description: 'Lights low, phone away: a calm winter bedroom before sleep with soft linen, a warm lamp and a cup of tea. Slow evening routine and cosy bedroom aesthetic. Every piece in the photo is linked. Save this.'
+  alt: Lights low, phone away. The ten quiet minutes before sleep.
+  status: approved
+- slug: f-bath-night
+  style: v4edit
+  pos: left
+  img: https://d8j0ntlcm91z4.cloudfront.net/user_3FDbNzlEbXxPd9YTEesHn3buNHV/hf_20261027_220512_1b643f36-f5a4-4242-b802-3cc352c341f3.png
+  kicker: Small rituals
+  head: Tonight is
+  tail: a bath night
+  sub: Candles, soft towels, a long soak.
+  url: /spa-bathroom-at-home/
+  board: Cosy Winter Home
+  title: Tonight is a bath night
+  description: 'Tonight is a bath night: candles, soft towels and a long soak in a calm, warm bathroom. Spa bathroom at home ideas, self care evening and cosy bathroom aesthetic. Every piece in the photo is linked. Save this.'
+  alt: Tonight is a bath night. Candles, soft towels, a long soak.
+  status: approved
+- slug: f-calm-wardrobe
+  style: v4edit
+  pos: left
+  img: https://d8j0ntlcm91z4.cloudfront.net/user_3FDbNzlEbXxPd9YTEesHn3buNHV/hf_20261027_220512_c25e4abe-8ac5-452c-9aa9-8ede2505813b.png
+  kicker: Slow Sundays
+  head: A calm wardrobe,
+  tail: a calm head
+  sub: Wooden hangers, lavender, room to breathe.
+  url: /look-wardrobe/
+  board: Cosy Winter Home
+  title: A calm wardrobe, a calm head
+  description: 'A calm wardrobe, a calm head: matching wooden hangers, lavender and natural storage boxes in a fresh, uncluttered wardrobe. Slow Sunday reset and wardrobe organisation aesthetic. Every piece in the photo is linked. Save this.'
+  alt: A calm wardrobe, a calm head. Wooden hangers, lavender, room to breathe.
+  status: approved
+- slug: word-gluggaveur
+  style: word
+  photo: photo-1509635022432-0220ac12960b
+  head: Gluggaveður
+  meta: (n.) Icelandic, GLOOG-ah-veth-ur
+  definition: Window-weather. Weather that is lovely to look at from inside, and bitter to be out in.
+  url: /cosy-living-room-ideas/
+  board: Cosy Winter Home
+  title: 'Gluggaveður meaning: the Icelandic word for window-weather'
+  description: 'Gluggaveður is the Icelandic word for window-weather: weather that looks beautiful from inside and is bitter to be out in. The best excuse to stay home with a blanket. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.'
+  alt: Gluggaveður meaning. Window-weather. Weather that is lovely to look at from inside, and bitter to be out in.
+  status: approved
+- slug: word-apricity
+  style: word
+  photo: photo-1613578519724-22fdb5d06388
+  head: Apricity
+  meta: (n.) English, a-PRISS-it-ee
+  definition: The warmth of the sun in winter.
+  url: /hygge-winter-home-ideas/
+  board: Cosy Winter Home
+  title: 'Apricity meaning: the old English word for the warmth of the winter sun'
+  description: Apricity is a rare old English word for the warmth of the sun in winter. That first patch of sunlight on the floor on a cold December morning. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.
+  alt: Apricity meaning. The warmth of the sun in winter.
+  status: approved
+- slug: word-querencia
+  style: word
+  photo: photo-1595304923891-df482fba5568
+  head: Querencia
+  meta: (n.) Spanish, keh-REN-see-ah
+  definition: The place where you feel most at home, where your strength is drawn from.
+  url: /hygge-meaning/
+  board: Cosy Winter Home
+  title: 'Querencia meaning: the Spanish word for the place you feel most yourself'
+  description: Querencia is the Spanish word for the place where you feel most at home and most yourself. For many of us it is one corner of one room. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.
+  alt: Querencia meaning. The place where you feel most at home, where your strength is drawn from.
+  status: approved
+- slug: word-waldeinsamkeit
+  style: word
+  photo: photo-1636957300326-018067481e5b
+  head: Waldeinsamkeit
+  meta: (n.) German, VALD-ine-zahm-kite
+  definition: The peaceful feeling of being alone in the woods.
+  url: /hygge-meaning/
+  board: Cosy Winter Home
+  title: 'Waldeinsamkeit meaning: the German word for being alone in the woods'
+  description: Waldeinsamkeit is the German word for the calm feeling of being alone in the woods. A winter walk in the quiet, then home to the warmth. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.
+  alt: Waldeinsamkeit meaning. The peaceful feeling of being alone in the woods.
+  status: approved
+- slug: word-cafune
+  style: word
+  photo: photo-1611855353885-154d05ed3000
+  head: Cafuné
+  meta: (n.) Brazilian Portuguese, kah-foo-NEH
+  definition: Running your fingers gently through the hair of someone you love.
+  url: /hygge-winter-home-ideas/
+  board: Cosy Winter Home
+  title: 'Cafuné meaning: the Portuguese word for a tender gesture'
+  description: Cafuné is the Brazilian Portuguese word for running your fingers gently through the hair of someone you love. Small tenderness on a slow winter evening. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.
+  alt: Cafuné meaning. Running your fingers gently through the hair of someone you love.
+  status: approved
+- slug: word-hjemmekos
+  style: word
+  photo: photo-1790996681726-c992945edd73
+  head: Hjemmekos
+  meta: (n.) Norwegian, YEM-meh-koos
+  definition: The cosiness of being at home. Candles lit, nowhere to go.
+  url: /cosy-living-room-ideas/
+  board: Cosy Winter Home
+  title: 'Hjemmekos meaning: the Norwegian word for the cosiness of being home'
+  description: 'Hjemmekos is the Norwegian word for the special cosiness of being at home: candles lit, a blanket, nowhere you need to be. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.'
+  alt: Hjemmekos meaning. The cosiness of being at home. Candles lit, nowhere to go.
+  status: approved
+- slug: word-saudade
+  style: word
+  photo: photo-1775297251758-6a543075180f
+  head: Saudade
+  meta: (n.) Portuguese, sow-DAH-deh
+  definition: A deep, gentle longing for something or someone you love and have lost.
+  url: /hygge-meaning/
+  board: Cosy Winter Home
+  title: 'Saudade meaning: the Portuguese word for a gentle longing'
+  description: Saudade is the Portuguese word for a deep, gentle longing for something or someone you love. Old letters, old photographs, a quiet winter evening. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.
+  alt: Saudade meaning. A deep, gentle longing for something or someone you love and have lost.
+  status: approved
+- slug: word-gokotta
+  style: word
+  photo: photo-1764588214549-52b9b96aa8c9
+  head: Gökotta
+  meta: (n.) Swedish, YUR-kot-ah
+  definition: Waking early to go outside and hear the first birds sing.
+  url: /hygge-meaning/
+  board: Cosy Winter Home
+  title: 'Gökotta meaning: the Swedish word for waking early to hear the birds'
+  description: Gökotta is the Swedish word for waking up early to go outside and hear the first birds sing. A slow, quiet start to the day. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.
+  alt: Gökotta meaning. Waking early to go outside and hear the first birds sing.
+  status: approved
+- slug: word-natsukashii
+  style: word
+  photo: photo-1785119774312-2c1dcf9771b2
+  head: Natsukashii
+  meta: (adj.) Japanese, nat-soo-KAH-shee
+  definition: A warm, happy feeling of nostalgia for something from the past.
+  url: /hygge-winter-home-ideas/
+  board: Cosy Winter Home
+  title: 'Natsukashii meaning: the Japanese word for happy nostalgia'
+  description: 'Natsukashii is the Japanese word for the warm, happy nostalgia of something from the past: a grandmother''s kitchen, an old song, the smell of baking. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.'
+  alt: Natsukashii meaning. A warm, happy feeling of nostalgia for something from the past.
+  status: approved
+- slug: word-shinrin-yoku
+  style: word
+  photo: photo-1614071747225-5605df2bfc9e
+  head: Shinrin-yoku
+  meta: (n.) Japanese, SHIN-rin YOH-koo
+  definition: Forest bathing. Slowing down among the trees to calm the mind.
+  url: /hygge-meaning/
+  board: Cosy Winter Home
+  title: 'Shinrin-yoku meaning: the Japanese art of forest bathing'
+  description: 'Shinrin-yoku is the Japanese practice of forest bathing: slowing down among the trees to calm the mind. A winter walk in the woods, then home to warmth. Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.'
+  alt: Shinrin-yoku meaning. Forest bathing. Slowing down among the trees to calm the mind.
+  status: approved
