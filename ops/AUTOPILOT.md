@@ -4,13 +4,12 @@ Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01KcYfPXL188kjMvJRvBabKQ
 Rules: never sign in or type passwords; never delete pins; no em dashes; realistic photos only; never reply "No response requested". Keep runs SHORT: no exploration, no reports beyond 2-3 lines.
 
-## A. DAILY POST (once a day, ~08:45 Dublin)
-1. cd /home/claude/dryandcosy (clone ZygisK/dryandcosy if missing), git pull.
-2. python3 ops/dayqueue.py 4 > /tmp/q.js   (marks the next 4 pins posted, prints the queue JS + stderr line with pool size)
-3. Load Chrome tools in ONE ToolSearch call (tabs_context_mcp, navigate, javascript_tool). PC Chrome = deviceId 4967f73a-3d1b-476e-96bd-341d524ee2b0 (select_browser it if several are connected). Navigate a new tab to https://ie.pinterest.com/dryandcosyhome/_created/ and execute the contents of /tmp/q.js there. DO NOT close that tab: it posts the pins over the next ~11 hours and skips duplicates itself.
-4. git commit (pins.yaml, [skip ci]) and push.
-5. Reply in 1-2 lines: what was queued, pool left, and the "last log" line (yesterday's results; flag any ERR). If pool left < 4, run section B now.
-If Chrome is unreachable: git checkout pins.yaml (do not push), tell the user in one line, stop.
+## A. QUEUE (every 2 days, from the main Claude session; fresh sessions cannot reach the PC Chrome)
+1. cd /home/claude/dryandcosy, git pull.
+2. python3 ops/dayqueue.py 8 > q.js  (next 8 approved pins, slots 09:00/12:30/16:00/19:45 Dublin over 2 days; marks them posted)
+3. In the PC Chrome open https://ie.pinterest.com/dryandcosyhome/_created/ in a new tab, run JSON.parse(localStorage.dc_log||'[]').slice(-10) to read the last run's results, then execute q.js there. LEAVE THE TAB OPEN (title becomes "DC autopilot: 8 queued").
+4. Commit pins.yaml [skip ci] and push. If pool left < 8, do section B (build ~16) before the next queue.
+5. Schedule the next run in 2 days (send_later into the same session). Reply in 2 lines.
 
 ## B. WEEKLY BUILD (Mondays ~07:45 Dublin, and whenever the pool is empty)
 Add ~28 new pins to pins.yaml (append; status: approved), push (no [skip ci]) so the GitHub Action renders them, wait for the run, spot-check 3 rendered images in static/pins/v2/.
