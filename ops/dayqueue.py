@@ -1,4 +1,5 @@
-"""Daily autopilot helper.  Usage: python3 ops/dayqueue.py [N=4] > /tmp/q.js
+"""Autopilot queue helper.  Usage: python3 ops/dayqueue.py [N=8] > /tmp/q.js
+Slots: 09:00, 12:30, 16:00, 19:45 Dublin, starting with the next free slot.
 Takes the next N approved pins, marks them posted in pins.yaml, prints ONE JS snippet
 to run in an open ie.pinterest.com tab. The page posts them hours apart (tab must stay
 open) and skips any title already on the account."""
@@ -6,7 +7,17 @@ import json, sys, yaml, subprocess
 N=int(sys.argv[1]) if len(sys.argv)>1 else 4
 pins=yaml.safe_load(open("pins.yaml"))
 todo=[p for p in pins if p.get("status")=="approved" and p.get("url")][:N]
-OFFS=[2,180,420,660,840][:N]
+import datetime as dt
+from zoneinfo import ZoneInfo
+tz=ZoneInfo("Europe/Dublin"); now=dt.datetime.now(tz)
+SL=[(9,0),(12,30),(16,0),(19,45)]
+slots=[]; d=now.date()
+while len(slots)<N:
+    for h,m in SL:
+        t=dt.datetime(d.year,d.month,d.day,h,m,tzinfo=tz)
+        if t>now+dt.timedelta(minutes=1) and len(slots)<N: slots.append(t)
+    d+=dt.timedelta(days=1)
+OFFS=[max(1,int((t-now).total_seconds()//60)) for t in slots]
 Q=[]
 for p,off in zip(todo,OFFS):
     o=subprocess.run([sys.executable,"ops/pinjs.py",p["slug"]],capture_output=True,text=True,check=True).stdout.strip()
