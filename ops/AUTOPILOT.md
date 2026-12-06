@@ -6,8 +6,9 @@ Rules: never sign in or type passwords; never delete pins; no em dashes; realist
 
 ## A. DAILY POST (once a day, ~08:45 Dublin)
 1. Clone/pull repo. Load Chrome tools in ONE ToolSearch call (tabs_context_mcp, tabs_create_mcp, navigate, javascript_tool). Use the PC Chrome (deviceId 4967f73a-3d1b-476e-96bd-341d524ee2b0; select_browser it if several browsers are connected).
-2. Navigate to https://ie.pinterest.com/dryandcosyhome/_created/ and run this JS; save the returned array to /tmp/titles.json:
-   const q=encodeURIComponent(JSON.stringify({options:{username:'dryandcosyhome',page_size:50,field_set_key:'grid_item'},context:{}}));(await fetch('/resource/UserActivityPinsResource/get/?data='+q,{headers:{'X-Requested-With':'XMLHttpRequest','X-Pinterest-PWS-Handler':'www/[username]/_created.js'}}).then(r=>r.json())).resource_response.data.map(p=>p.title||'')
+2. Navigate to https://ie.pinterest.com/dryandcosyhome/_created/ and run this JS (pages through ALL created pins); save the returned JSON array to /tmp/titles.json:
+   const H={'X-Requested-With':'XMLHttpRequest','X-Pinterest-PWS-Handler':'www/[username]/_created.js'};let all=[],bm=null;for(let k=0;k<20;k++){const o={username:'dryandcosyhome',page_size:50,field_set_key:'grid_item'};if(bm)o.bookmarks=[bm];const r=await fetch('/resource/UserActivityPinsResource/get/?data='+encodeURIComponent(JSON.stringify({options:o,context:{}})),{headers:H}).then(r=>r.json());all.push(...(r.resource_response.data||[]).map(p=>p.title||''));bm=r.resource_response.bookmark;if(!bm||bm==='-end-')break;}JSON.stringify(all)
+   (If the output is truncated, instead run the JS with `window._t=...` then read it back in chunks: JSON.stringify(window._t.slice(0,60)) etc.)
 3. python3 ops/dayqueue.py /tmp/titles.json 4 > /tmp/q.js   (it marks yesterday's posted pins and prints the queue JS)
 4. Execute /tmp/q.js in that same tab. DO NOT close the tab (it posts the pins over the day).
 5. Commit + push pins.yaml if changed. If "pool left" < 8, say so in one line (the weekly build refills it).
