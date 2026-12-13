@@ -20,4 +20,4 @@ Use ops/stats for what is working. Keep the run efficient.
 
 ## 13 Dec: in-page queue abandoned
 The queued tab kept getting closed or discarded by Chrome (Memory Saver), so queued pins never posted (8-12 Dec lost).
-New mode: ONE wake per day (send_later chain, ~18:13 UTC). Each wake posts the next 3 approved pins immediately, 12s apart, in a pinterest tab (check Created list for dupes first), marks them posted, pushes, schedules the next day. If pool < 3, build ~15 (section B) first.
+New mode: ONE wake per day (send_later chain, ~18:13 UTC). Each wake: python3 ops/postnow.py 3 > now.js, run now.js in a pinterest tab, markposted the returned slugs (posts the next 3 approved pins, 12s apart, in a pinterest tab (check Created list for dupes first), marks them posted, pushes, schedules the next day. If pool < 3, build ~15 (section B) first.
