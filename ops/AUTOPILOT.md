@@ -17,3 +17,7 @@ Mix: ~18 word pins + ~10 feeling pins. Rules in ops/daily-review.md ("30 Nov" + 
 - word pins: style word, new untranslatable cosy/winter words not already in pins.yaml, fields photo (Unsplash id photo-XXXX), head, meta "(n.) Language, PRO-nun-ci-ation", definition, url one of /hygge-meaning/ /hygge-winter-home-ideas/ /cosy-living-room-ideas/, board Cosy Winter Home, title "<Word> meaning: the <Language> word for ...", description + " Beautiful words for a cosy home, slow living and hygge style winter evenings. Save this word.". Find free photos in Chrome: fetch https://unsplash.com/s/photos/<query>?orientation=portrait&license=free from an unsplash.com tab and parse img[src*="images.unsplash.com/photo-"].
 - feeling pins: style v4edit, pos left, img = an existing Higgsfield img URL from pins.yaml matching a /look-*/ page photo, quiet kicker, short first-person emotional head/tail, title = head+tail, NO badge, NO selling words; url the matching /look-*/ page; board Cosy Winter Home.
 Use ops/stats for what is working. Keep the run efficient.
+
+## 13 Dec: in-page queue abandoned
+The queued tab kept getting closed or discarded by Chrome (Memory Saver), so queued pins never posted (8-12 Dec lost).
+New mode: ONE wake per day (send_later chain, ~18:13 UTC). Each wake posts the next 3 approved pins immediately, 12s apart, in a pinterest tab (check Created list for dupes first), marks them posted, pushes, schedules the next day. If pool < 3, build ~15 (section B) first.
